@@ -10,7 +10,7 @@
   "identity": {
     "distribution": "millwork-solver",
     "import_package": "millwork_solver",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "license": "Apache-2.0",
     "supported_cpython": [
       "3.11",
@@ -21,22 +21,22 @@
   },
   "artifacts": [
     {
-      "filename": "millwork_solver-0.1.2-py3-none-any.whl",
+      "filename": "millwork_solver-0.1.3-py3-none-any.whl",
       "kind": "wheel",
-      "sha256": "7f3e93ac2f50a3a9bb643ec425f6b1666455c209c03abae0561b4e611a6d881f",
-      "size_bytes": 92360
+      "sha256": "ed287954c115e72f5822a52633f53b98984585dec54eff7adaac82bd76b332ec",
+      "size_bytes": 95387
     },
     {
-      "filename": "millwork_solver-0.1.2.tar.gz",
+      "filename": "millwork_solver-0.1.3.tar.gz",
       "kind": "sdist",
-      "sha256": "460071ab8754d166d122de7e128e60a6e21a517e7c1e0529784fb45bd45056a1",
-      "size_bytes": 19720
+      "sha256": "13c2f50910521cf2db4ae8c71d042859c0eb0444be92255e2dd8a147e2449888",
+      "size_bytes": 20061
     }
   ],
   "candidate_evidence": {
     "status": "READY",
-    "packet_sha256": "39ed92aceef671077329d9c0377031d5772e62e5f8378b5d41cfc880d95b7387",
-    "operation_snapshot_sha256": "e80bed697f215c56da5177a31d27326fd9ed02f40ba13cda1e6271e605edd91a",
+    "packet_sha256": "7bee51d3b490a4fc2e0955692bc695a3b57002d3ca8ebf8699efbe69bd2efe08",
+    "operation_snapshot_sha256": "8c8135fa58d5ee3389af2d8cdeb48b6617b8cb1c1253c9de129e88142469bba4",
     "behavior_drift_validated": true,
     "supply_chain_checks_passed": true
   },
@@ -98,14 +98,14 @@
       "size_bytes": 6560
     },
     {
-      "path": "dist/millwork_solver-0.1.2-py3-none-any.whl",
-      "sha256": "7f3e93ac2f50a3a9bb643ec425f6b1666455c209c03abae0561b4e611a6d881f",
-      "size_bytes": 92360
+      "path": "dist/millwork_solver-0.1.3-py3-none-any.whl",
+      "sha256": "ed287954c115e72f5822a52633f53b98984585dec54eff7adaac82bd76b332ec",
+      "size_bytes": 95387
     },
     {
-      "path": "dist/millwork_solver-0.1.2.tar.gz",
-      "sha256": "460071ab8754d166d122de7e128e60a6e21a517e7c1e0529784fb45bd45056a1",
-      "size_bytes": 19720
+      "path": "dist/millwork_solver-0.1.3.tar.gz",
+      "sha256": "13c2f50910521cf2db4ae8c71d042859c0eb0444be92255e2dd8a147e2449888",
+      "size_bytes": 20061
     },
     {
       "path": "LICENSE",
@@ -114,8 +114,8 @@
     },
     {
       "path": "publish-binding.json",
-      "sha256": "782f123f677f54596678d503576bb4a44146325a724dbaee1489430f938c30e2",
-      "size_bytes": 956
+      "sha256": "bfb28cdcbd859cb359a7cfb91e3d67f2b2ed7426b530913f002db985051c2c8d",
+      "size_bytes": 802
     },
     {
       "path": "PUBLISHING.md",

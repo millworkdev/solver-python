@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
   "binding_id": "millworkdev.solver-python.private-source-bridge.v1",
-  "status": "ready_for_operator_dispatch",
-  "version": "0.1.2",
-  "reviewed_public_export_sha": "35165c990e27c7849654d0931502c2258257db6e",
+  "status": "operator_evidence_required",
+  "version": "0.1.3",
+  "reviewed_public_export_sha": null,
   "private_source_assurance": {
-    "assurance_id": "millwork-solver-0.1.2-source-assurance-a0a87c70e9a568df",
-    "assurance_sha256": "a0a87c70e9a568df2ace095484b816f6690943b276df51022689111a5b9ef083"
+    "assurance_id": null,
+    "assurance_sha256": null
   },
   "artifacts": [
     {
-      "filename": "millwork_solver-0.1.2-py3-none-any.whl",
+      "filename": "millwork_solver-0.1.3-py3-none-any.whl",
       "kind": "wheel",
-      "sha256": "7f3e93ac2f50a3a9bb643ec425f6b1666455c209c03abae0561b4e611a6d881f",
-      "size_bytes": 92360
+      "sha256": "ed287954c115e72f5822a52633f53b98984585dec54eff7adaac82bd76b332ec",
+      "size_bytes": 95387
     },
     {
-      "filename": "millwork_solver-0.1.2.tar.gz",
+      "filename": "millwork_solver-0.1.3.tar.gz",
       "kind": "sdist",
-      "sha256": "460071ab8754d166d122de7e128e60a6e21a517e7c1e0529784fb45bd45056a1",
-      "size_bytes": 19720
+      "sha256": "13c2f50910521cf2db4ae8c71d042859c0eb0444be92255e2dd8a147e2449888",
+      "size_bytes": 20061
     }
   ],
   "publication": {
