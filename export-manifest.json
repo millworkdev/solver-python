@@ -114,8 +114,8 @@
     },
     {
       "path": "publish-binding.json",
-      "sha256": "bfb28cdcbd859cb359a7cfb91e3d67f2b2ed7426b530913f002db985051c2c8d",
-      "size_bytes": 802
+      "sha256": "f6146a79d800554fcef298e3a17885cc3633168b83221a11db43b458d22613b2",
+      "size_bytes": 956
     },
     {
       "path": "PUBLISHING.md",
