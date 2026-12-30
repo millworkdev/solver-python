@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "binding_id": "millworkdev.solver-python.private-source-bridge.v1",
-  "status": "operator_evidence_required",
+  "status": "ready_for_operator_dispatch",
   "version": "0.1.4",
-  "reviewed_public_export_sha": null,
+  "reviewed_public_export_sha": "3e47ff23c62b61c55892d18e5360ccd088992ac7",
   "private_source_assurance": {
-    "assurance_id": null,
-    "assurance_sha256": null
+    "assurance_id": "millwork-solver-0.1.4-source-assurance-3f54d23a515c6a56",
+    "assurance_sha256": "3f54d23a515c6a568ab912e0f18de358b45a29c0fbb61ae5d11b59a940289ed9"
   },
   "artifacts": [
     {
